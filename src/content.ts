@@ -56,6 +56,7 @@ export const portfolio = {
   projects: [
     {
       name: 'Resume Analyzer',
+      demo: 'https://resumematch.up.railway.app/',
       category: 'AI Engineering / Full Stack',
       problem:
         'Job seekers get vague feedback on how well a resume fits a role. They can’t see which requirements lack evidence, and tools that return a single unexplained AI score give them nothing to check or trust.',
